@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\n  \"app\": {},\n  \"appUsingSizeAdjust\": false,\n  \"pages\": {\n    \"/_app\": [\n      \"static/media/e3t4euO8T_267oIAQAu6jDQyK3nVivNm4I81-s.p.fa514c44.woff2\"\n    ],\n    \"/\": [\n      \"static/media/e3t4euO8T_267oIAQAu6jDQyK3nVivNm4I81-s.p.fa514c44.woff2\"\n    ]\n  },\n  \"pagesUsingSizeAdjust\": true\n}"
